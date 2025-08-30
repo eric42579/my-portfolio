@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eric的電商網站-專營日本零食</title>
+  <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f4f4f4;
+    color: #333;
+  }
+
+    header {
+      background-color: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      margin-top: 10px;
+      font-size: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 25px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .intro {
+      text-align: center;
+      margin: 30px 0;
+      font-size: 18px;
+      line-height: 2;
+    }
+
+    .slideshow {
+      max-width: 1000px;
+      margin: 0 auto 40px;
+      overflow: hidden;
+      border-radius: 15px;
+    }
+
+    .slideshow img {
+      width: 100%;
+      display: none;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .product-card {
+      background-color: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .product-card img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    .product-card h3 {
+      margin: 10px 0;
+    }
+
+    .price {
+      color: #e91e63;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      background-color: #e91e63;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background-color: #d81b60;
+    }
+
+    .menu-buttons {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .menu-buttons button {
+      background-color: #555;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin: 0 10px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .menu-buttons button:hover {
+      background-color: #777;
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    section {
+      padding: 50px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Eric的電商網站 - 專營日本零食</h1>
+    <nav>
+      <a href="#home">首頁</a>
+      <a href="#products">商品</a>
+      <a href="#about">關於我們</a>
+      <a href="#contact">聯絡</a>
+    </nav>
+  </header>
+
+  <section id="home" class="container" style="display: flex; justify-content: space-between; align-items: flex-start; gap: 30px;">
+    <div class="intro" style="flex: 1; text-align: left; font-size: 18px; line-height: 2;">
+      <h2 style="margin-bottom: 20px;">歡迎光臨 Eric 的日本零食小店！</h2>
+      <p>
+        如果你是以下五種人，請一定要來逛逛我們的小店：<br>
+        👍情人節快到了，但不知道該送什麼給另一半的人<br>
+        👍超喜歡日本零食，一天沒有吃就會睡不著覺的人<br>
+        👍吃膩了台灣零食，想嘗試不同口味的人<br>
+        👍覺得其他伴手禮店都賣很貴，想在花費上精打細算的人<br>
+        👍曾經吃過超級喜歡的日本零食，卻都找不到那記憶中好滋味的人
+      </p>
+    </div>
+
+     <div class="slideshow" style="flex: 1; max-width: 400px;">
+      <img src="夕張哈密瓜餅乾.jpg" alt="零食1" class="slide" style="width: 100%; display: none;">
+      <img src="LeTAO紅茶巧克力餅乾.jpg" alt="零食2" class="slide" style="width: 100%; display: none;">
+      <img src="六花亭葡萄奶油夾心餅乾.jpg" alt="零食3" class="slide" style="width: 100%; display: none;">
+	  <img src="Yoku Moku 雪茄蛋捲.jpg" alt="零食4" class="slide" style="width: 100%; display: none;">
+	  <img src="NewYork Perfect Cheese 奶油起司脆餅.jpg" alt="零食5" class="slide" style="width: 100%; display: none;">
+	  <img src="白色戀人.jpg" alt="零食6" class="slide" style="width: 100%; display: none;">
+	  <img src="YBC 起司夾心餅乾.jpg" alt="零食7" class="slide" style="width: 100%; display: none;">
+	  <img src="一榮鱈魚香絲.jpg" alt="零食8" class="slide" style="width: 100%; display: none;">
+	  <img src="山榮落花生點心麵.jpg" alt="零食9" class="slide" style="width: 100%; display: none;">
+	  <img src="湖池屋和風BBQ餅乾.jpg" alt="零食10" class="slide" style="width: 100%; display: none;">
+	  <img src="傳六什錦.jpg" alt="零食11" class="slide" style="width: 100%; display: none;">
+	  <img src="薯條三兄弟.jpg" alt="零食12" class="slide" style="width: 100%; display: none;">
+    </div>
+  </section>
+
+  <section id="products" class="container">
+    <h2>熱門商品</h2>
+    <div class="menu-buttons">
+      <button onclick="showCategory('sweet')">甜食</button>
+      <button onclick="showCategory('savory')">鹹食</button>
+    </div>
+
+    <div id="sweet" class="product-grid">
+      <div class="product-card">
+        <img src="夕張哈密瓜餅乾.jpg" alt="夕張哈密瓜餅乾">
+        <h3>夕張哈密瓜餅乾</h3>
+        <p class="price">$350</p>
+        <button class="btn">加入購物車</button>
+      </div>
+      <div class="product-card">
+        <img src="LeTAO紅茶巧克力餅乾.jpg" alt="LeTAO紅茶巧克力餅乾">
+        <h3>LeTAO紅茶巧克力餅乾</h3>
+        <p class="price">$450</p>
+        <button class="btn">加入購物車</button>
+      </div>
+      <div class="product-card">
+        <img src="六花亭葡萄奶油夾心餅乾.jpg" alt="六花亭葡萄奶油夾心餅乾">
+        <h3>六花亭葡萄奶油夾心餅乾</h3>
+        <p class="price">$500</p>
+        <button class="btn">加入購物車</button>
+      </div>
+      <div class="product-card">
+        <img src="Yoku Moku 雪茄蛋捲.jpg" alt="Yoku Moku 雪茄蛋捲">
+        <h3>Yoku Moku 雪茄蛋捲</h3>
+        <p class="price">$420</p>
+        <button class="btn">加入購物車</button>
+      </div>
+      <div class="product-card">
+        <img src="NewYork Perfect Cheese 奶油起司脆餅.jpg" alt="NewYork Perfect Cheese 奶油起司脆餅">
+        <h3>NewYork Perfect Cheese 奶油起司脆餅</h3>
+        <p class="price">$200</p>
+        <button class="btn">加入購物車</button>
+      </div>
+      <div class="product-card">
+        <img src="白色戀人.jpg" alt="白色戀人">
+        <h3>白色戀人</h3>
+        <p class="price">$280</p>
+        <button class="btn">加入購物車</button>
+      </div>
+    </div>
+
+    <div id="savory" class="product-grid" style="display:none;">
+      <div class="product-card">
+        <img src="YBC 起司夾心餅乾.jpg" alt="YBC 起司夾心餅乾">
+        <h3>YBC 起司夾心餅乾</h3>
+        <p class="price">$180</p>
+        <button class="btn">加入購物車</button>
+      </div>
+      <div class="product-card">
+        <img src="一榮鱈魚香絲.jpg" alt="一榮鱈魚香絲">
+        <h3>一榮鱈魚香絲</h3>
+        <p class="price">$220</p>
+        <button class="btn">加入購物車</button>
+      </div>
+      <div class="product-card">
+        <img src="山榮落花生點心麵.jpg" alt="山榮落花生點心麵">
+        <h3>山榮落花生點心麵</h3>
+        <p class="price">$260</p>
+        <button class="btn">加入購物車</button>
+      </div>
+      <div class="product-card">
+        <img src="湖池屋和風BBQ餅乾.jpg" alt="湖池屋和風BBQ餅乾">
+        <h3>湖池屋和風BBQ餅乾</h3>
+        <p class="price">$150</p>
+        <button class="btn">加入購物車</button>
+      </div>
+      <div class="product-card">
+        <img src="傳六什錦.jpg" alt="傳六什錦">
+        <h3>傳六什錦</h3>
+        <p class="price">$190</p>
+        <button class="btn">加入購物車</button>
+      </div>
+      <div class="product-card">
+        <img src="薯條三兄弟.jpg" alt="薯條三兄弟">
+        <h3>薯條三兄弟</h3>
+        <p class="price">$210</p>
+        <button class="btn">加入購物車</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="container">
+    <h2>關於我們</h2>
+    <p style="text-align:center; font-size:18px; line-height:2;">
+      我們是來自台灣的零食愛好者，專營日本在地特色零食，希望將甜美與驚喜帶進每一位顧客的生活中！<br>
+      Eric的電商網站堅持挑選高品質、日本直送的美味商品，無論是當作禮物或犒賞自己，都是最佳選擇！
+    </p>
+  </section>
+
+  <section id="contact" class="container">
+    <h2>聯絡我們</h2>
+    <p style="text-align:center; font-size:18px; line-height:2;">
+      📧 Email：eric.snackstore@example.com<br>
+      📱 LINE ID：@ericsnackshop<br>
+      📍 地址：台北市忠孝東路三段1號<br>
+      💬 IG：@ericjapansnacks
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Eric的電商網站 | 歡迎分享與推薦給親朋好友！</p>
+  </footer>
+
+  <script>
+    // 輪播圖片動畫
+    let slides = document.querySelectorAll(".slide");
+    let index = 0;
+
+    function showSlide() {
+      slides.forEach((slide, i) => {
+        slide.style.display = (i === index) ? "block" : "none";
+      });
+      index = (index + 1) % slides.length;
+    }
+    setInterval(showSlide, 3000);
+
+    // 商品分類切換
+    function showCategory(category) {
+      document.getElementById("sweet").style.display = (category === 'sweet') ? 'grid' : 'none';
+      document.getElementById("savory").style.display = (category === 'savory') ? 'grid' : 'none';
+    }
+	</script>
+</body>
+</html>
